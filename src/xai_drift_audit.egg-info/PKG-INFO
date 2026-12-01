@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: xai-drift-audit
+Version: 0.1.0
+Summary: Auditing the stability of XAI methods (SHAP, LIME) under data drift in credit models.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: xgboost
+Requires-Dist: shap
+Requires-Dist: lime
+Requires-Dist: scipy
+Requires-Dist: pyyaml
+Requires-Dist: mlflow
+Requires-Dist: pytest
+Requires-Dist: ruff
+Dynamic: license-file
+
+# xai-drift-audit
+
+Auditing the stability of XAI methods (SHAP, LIME) under data drift in credit models.
+
+## Research question
+
+## Setup
+
+## Project structure
+
+## Roadmap

@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+lime
+scipy
+pyyaml
+mlflow
+pytest
+ruff
