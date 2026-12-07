@@ -1,0 +1,39 @@
+data:
+  raw_path: data/raw/accepted_2007_to_2018Q4.csv
+  processed_dir: data/processed
+  reference_year: 2015
+  comparison_year: 2016
+  resolved_statuses:
+    - Fully Paid
+    - Charged Off
+  target: default
+  numeric_features:
+    - loan_amnt
+    - int_rate
+    - annual_inc
+    - dti
+    - fico_range_low
+  categorical_features:
+    - term
+    - grade
+    - emp_length
+    - home_ownership
+    - purpose
+
+model:
+  type: xgboost
+  random_state: 42
+  test_size: 0.2
+
+drift:
+  psi_bins: 10
+
+explain:
+  methods:
+    - shap
+    - lime
+  sample_size: 500
+  random_state: 42
+
+tracking:
+  mlflow_experiment: xai-drift-audit
