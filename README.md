@@ -30,6 +30,7 @@ Running `notebooks/01_explore_data.ipynb` (using the `.venv` kernel) filters 201
 
 ```text
 xai-drift-audit/
+├── .github/workflows/ci.yml  # GitHub Actions CI (Ruff, mypy, pytest)
 ├── configs/                  # Experiment YAML configurations (default.yaml)
 ├── data/
 │   ├── raw/                  # Raw datasets (gitignored)
